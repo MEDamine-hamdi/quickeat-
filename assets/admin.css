@@ -1,0 +1,71 @@
+/* === RESET & BASE === */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; background: #f5f5f5; color: #1a1a1a; display: flex; }
+
+/* === SIDEBAR === */
+.sidebar {
+  width: 240px; min-height: 100vh; background: #1e293b; color: #cbd5e1;
+  display: flex; flex-direction: column; position: fixed; top: 0; left: 0;
+}
+.sidebar-logo { padding: 1.5rem; font-size: 1.2rem; font-weight: 700; color: #f97316; border-bottom: 1px solid #334155; }
+.sidebar nav a {
+  display: flex; align-items: center; gap: 10px;
+  padding: .75rem 1.5rem; color: #94a3b8; text-decoration: none; transition: all .15s;
+}
+.sidebar nav a:hover, .sidebar nav a.active { color: #fff; background: #334155; border-left: 3px solid #f97316; }
+
+/* === MAIN === */
+main { margin-left: 240px; padding: 2rem; flex: 1; }
+
+/* === PAGE HEADER === */
+.page-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
+.page-header h1 { font-size: 1.5rem; font-weight: 700; }
+
+/* === BUTTONS === */
+.btn-primary { background: #f97316; color: #fff; border: none; padding: .6rem 1.2rem; border-radius: 8px; cursor: pointer; text-decoration: none; font-size: 14px; font-weight: 600; }
+.btn-primary:hover { background: #ea6c0e; }
+.btn-secondary { background: #e2e8f0; color: #475569; border: none; padding: .6rem 1.2rem; border-radius: 8px; cursor: pointer; text-decoration: none; font-size: 14px; }
+.btn-edit { color: #3b82f6; text-decoration: none; font-size: 13px; margin-right: 8px; }
+.btn-delete { color: #ef4444; text-decoration: none; font-size: 13px; }
+
+/* === TABLE === */
+.data-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.data-table th { background: #f8fafc; padding: .75rem 1rem; text-align: left; font-size: 12px; color: #64748b; text-transform: uppercase; border-bottom: 1px solid #e2e8f0; }
+.data-table td { padding: .75rem 1rem; border-bottom: 1px solid #f1f5f9; }
+
+/* === BADGES === */
+.badge { display: inline-block; padding: 3px 10px; border-radius: 100px; font-size: 12px; font-weight: 600; }
+.badge.green, .badge-livree { background: #dcfce7; color: #16a34a; }
+.badge.red, .badge-annulee { background: #fee2e2; color: #dc2626; }
+.badge-en_attente { background: #fef9c3; color: #854d0e; }
+.badge-en_cours { background: #dbeafe; color: #1d4ed8; }
+
+/* === STATS GRID === */
+.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 2rem; }
+.stat-card { background: #fff; border-radius: 12px; padding: 1.25rem; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.stat-icon { font-size: 2rem; }
+.stat-value { font-size: 2rem; font-weight: 700; color: #1e293b; }
+.stat-label { font-size: 13px; color: #64748b; margin-top: 4px; }
+
+/* === CHARTS === */
+.chart-card, .top-card { background: #fff; border-radius: 12px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.chart-card h2, .top-card h2 { font-size: 1rem; font-weight: 600; margin-bottom: 1rem; color: #1e293b; }
+.top-card ol { padding-left: 1.5rem; line-height: 2; }
+
+/* === FORMS === */
+.form-card { background: #fff; border-radius: 12px; padding: 2rem; max-width: 600px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.form-group { margin-bottom: 1.25rem; }
+.form-group label { display: block; font-size: 13px; font-weight: 600; color: #374151; margin-bottom: .4rem; }
+.form-group input, .form-group textarea, .form-group select { width: 100%; border: 1px solid #d1d5db; border-radius: 8px; padding: .6rem .9rem; font-size: 14px; }
+.form-group input:focus, .form-group textarea:focus { outline: none; border-color: #f97316; box-shadow: 0 0 0 3px rgba(249,115,22,.15); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+/* === ALERTS === */
+.alert { padding: .85rem 1rem; border-radius: 8px; margin-bottom: 1rem; font-size: 14px; }
+.alert.success { background: #dcfce7; color: #15803d; border: 1px solid #bbf7d0; }
+.alert.error { background: #fee2e2; color: #b91c1c; border: 1px solid #fecaca; }
+
+/* === FILTER BAR === */
+.filter-bar { display: flex; gap: .5rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
+.filter-btn { padding: .4rem 1rem; border-radius: 100px; border: 1px solid #e2e8f0; text-decoration: none; font-size: 13px; color: #64748b; }
+.filter-btn.active { background: #f97316; color: #fff; border-color: #f97316; }
